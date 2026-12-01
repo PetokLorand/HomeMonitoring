@@ -7,10 +7,11 @@ name = "acmonitor"
 version = "0.1.0"
 description = "Monitor and schedule a Beko/Arçelik air conditioner through a Broadlink IR blaster"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.9"
 # Pure-Python only, so it installs anywhere: Raspberry Pi (32/64-bit), Termux on Android, ...
 dependencies = [
     "paho-mqtt>=2.0",
+    "tomli>=2.0; python_version < '3.11'",
 ]
 
 [project.optional-dependencies]

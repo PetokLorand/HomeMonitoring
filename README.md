@@ -30,7 +30,7 @@ integration, the source used here for how it works.
 
 Everything is pure Python (its only dependency is `paho-mqtt`), so it runs on any Raspberry Pi
 (Zero W included, 32- or 64-bit OS), any Linux box, or an Android phone (see below).
-Python 3.11 or newer is required.
+Python 3.9 or newer is required.
 
 ### Android phone (Termux), to try it out or as a stop-gap server
 
